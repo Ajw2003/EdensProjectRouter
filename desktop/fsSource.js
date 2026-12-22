@@ -64,7 +64,7 @@ async function readSessionText(dir, project, file) {
   }
 }
 
-const TRANSCRIPT_MAX = 5 * 1024 * 1024;
+const TRANSCRIPT_MAX = 100 * 1024 * 1024;
 // Reads from fromByte to the end; from 0 on a big file, only the last 5 MB (cut to a whole line).
 async function readTranscript(dir, project, file, fromByte) {
   const full = path.join(dir, 'projects', safeName(project), safeName(file));
